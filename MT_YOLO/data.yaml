@@ -1,0 +1,12 @@
+# MT: five defect classes; Free images have empty labels.
+path: "C:/Users/20903/Desktop/MT_YOLO"
+train: images/train
+val: images/val
+test: images/test
+nc: 5
+names:
+  0: Blowhole
+  1: Break
+  2: Crack
+  3: Fray
+  4: Uneven

@@ -1,0 +1,94 @@
+{
+  "source": "C:\\Users\\20903\\Desktop\\Magnetic-tile-defect-datasets.-master",
+  "output": "C:\\Users\\20903\\Desktop\\MT_YOLO",
+  "seed": 2026,
+  "ratio": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "original_images": 1344,
+  "included_images": 1338,
+  "excluded_images": [
+    {
+      "source": "MT_Uneven\\Imgs\\exp3_num_24829.jpg",
+      "reason": "No component >=5 pixels"
+    },
+    {
+      "source": "MT_Uneven\\Imgs\\exp3_num_45042.jpg",
+      "reason": "Empty defect mask"
+    },
+    {
+      "source": "MT_Uneven\\Imgs\\exp4_num_124690.jpg",
+      "reason": "Empty defect mask"
+    },
+    {
+      "source": "MT_Uneven\\Imgs\\exp4_num_24843.jpg",
+      "reason": "No component >=5 pixels"
+    },
+    {
+      "source": "MT_Uneven\\Imgs\\exp4_num_352527.jpg",
+      "reason": "Empty defect mask"
+    },
+    {
+      "source": "MT_Uneven\\Imgs\\exp4_num_45057.jpg",
+      "reason": "Empty defect mask"
+    }
+  ],
+  "classes": [
+    "Blowhole",
+    "Break",
+    "Crack",
+    "Fray",
+    "Uneven"
+  ],
+  "mask_threshold": ">=128",
+  "connectivity": 8,
+  "min_component_area": 5,
+  "ignored_components": 18,
+  "total_boxes": 444,
+  "split_summary": {
+    "train": {
+      "images": 802,
+      "boxes": 265,
+      "normal_images": 571,
+      "categories": {
+        "Blowhole": 69,
+        "Break": 51,
+        "Crack": 34,
+        "Fray": 19,
+        "Uneven": 58,
+        "Free": 571
+      }
+    },
+    "val": {
+      "images": 266,
+      "boxes": 88,
+      "normal_images": 190,
+      "categories": {
+        "Blowhole": 23,
+        "Break": 17,
+        "Crack": 11,
+        "Fray": 6,
+        "Uneven": 19,
+        "Free": 190
+      }
+    },
+    "test": {
+      "images": 270,
+      "boxes": 91,
+      "normal_images": 191,
+      "categories": {
+        "Blowhole": 23,
+        "Break": 17,
+        "Crack": 12,
+        "Fray": 7,
+        "Uneven": 20,
+        "Free": 191
+      }
+    }
+  },
+  "exact_duplicate_groups": 0,
+  "validation": "Passed image integrity, label bounds, coordinate reconstruction, exact duplicate split checks",
+  "limitations": "Custom stratified image split, not an official benchmark split. Specimen IDs unavailable; specimen independence and near-duplicate independence not established. Each mask component >=5 pixels is a box; disconnected parts are not instance annotated."
+}
